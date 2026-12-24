@@ -1,0 +1,1617 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-15T03:20:11.128Z",
+  "seeds": {
+    "first": 1,
+    "last": 200
+  },
+  "scenarios": [
+    "lead_brake",
+    "cutin",
+    "weave",
+    "passby",
+    "blind",
+    "squeeze",
+    "oncoming_edge"
+  ],
+  "modes": [
+    "off",
+    "base",
+    "vn"
+  ],
+  "densities": {
+    "sparse": {
+      "level": 0,
+      "extra": 0,
+      "motoShare": 0.8
+    },
+    "medium": {
+      "level": 1,
+      "extra": 4,
+      "motoShare": 0.8
+    },
+    "dense": {
+      "level": 2,
+      "extra": 8,
+      "motoShare": 0.8
+    },
+    "very_dense": {
+      "level": 3,
+      "extra": 14,
+      "motoShare": 0.8
+    }
+  },
+  "config": {
+    "base": {
+      "useLat": false,
+      "mCar": 0.1,
+      "mMoto": 0.1,
+      "motoScale": 1,
+      "fcw": 2.4,
+      "aeb1": 1.5,
+      "aeb2": 1,
+      "confCar": 0.1,
+      "confMoto": 0.4,
+      "bswMinW": 1.2,
+      "bswPredict": 0
+    },
+    "vn": {
+      "useLat": true,
+      "mCar": 0.1,
+      "mMoto": 0.5,
+      "motoScale": 1.3,
+      "fcw": 2.4,
+      "aeb1": 1.5,
+      "aeb2": 1,
+      "confCar": 0.1,
+      "confMoto": 0.1,
+      "bswMinW": 0,
+      "bswPredict": 1
+    }
+  },
+  "simulator_sha256": "e936af5c3e6e660492eb0b261616ded3354ee3a52f99e7aeed2f8f545f202efd",
+  "runner_sha256": "6651a8b06fe31d905a06ba0f0822dcc86e8b1cadc51da1e3bf9b7ca4923a8006",
+  "runs": 16800,
+  "runtime_s": 63.898,
+  "summary": [
+    {
+      "density": "sparse",
+      "mode": "off",
+      "episodes": 1400,
+      "collisions": 992,
+      "collision_rate": 0.7085714285714285,
+      "ci95": [
+        0.684222416143512,
+        0.7317789332964817
+      ],
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "passby_fcw_s": 0,
+      "passby_aeb_s": 0,
+      "mean_actors": 3.142857142857143
+    },
+    {
+      "density": "sparse",
+      "mode": "base",
+      "episodes": 1400,
+      "collisions": 507,
+      "collision_rate": 0.36214285714285716,
+      "ci95": [
+        0.3373753374191037,
+        0.3876648665469277
+      ],
+      "mean_fcw_s": 0.7829285714285709,
+      "mean_aeb_s": 0.984916666666666,
+      "passby_fcw_s": 0,
+      "passby_aeb_s": 0,
+      "mean_actors": 3.142857142857143
+    },
+    {
+      "density": "sparse",
+      "mode": "vn",
+      "episodes": 1400,
+      "collisions": 15,
+      "collision_rate": 0.010714285714285714,
+      "ci95": [
+        0.006503605232790269,
+        0.017602818169964
+      ],
+      "mean_fcw_s": 1.5758452380952368,
+      "mean_aeb_s": 2.200452380952377,
+      "passby_fcw_s": 0.9544166666666662,
+      "passby_aeb_s": 0.46783333333333327,
+      "mean_actors": 3.142857142857143
+    },
+    {
+      "density": "medium",
+      "mode": "off",
+      "episodes": 1400,
+      "collisions": 992,
+      "collision_rate": 0.7085714285714285,
+      "ci95": [
+        0.684222416143512,
+        0.7317789332964817
+      ],
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "passby_fcw_s": 0,
+      "passby_aeb_s": 0,
+      "mean_actors": 7.142857142857143
+    },
+    {
+      "density": "medium",
+      "mode": "base",
+      "episodes": 1400,
+      "collisions": 505,
+      "collision_rate": 0.3607142857142857,
+      "ci95": [
+        0.33597216928618634,
+        0.3862187103686122
+      ],
+      "mean_fcw_s": 0.8183809523809519,
+      "mean_aeb_s": 1.0301785714285707,
+      "passby_fcw_s": 0.015249999999999994,
+      "passby_aeb_s": 0.012000000000000005,
+      "mean_actors": 7.142857142857143
+    },
+    {
+      "density": "medium",
+      "mode": "vn",
+      "episodes": 1400,
+      "collisions": 36,
+      "collision_rate": 0.025714285714285714,
+      "ci95": [
+        0.018631116238922954,
+        0.035393212431776074
+      ],
+      "mean_fcw_s": 1.6548095238095224,
+      "mean_aeb_s": 2.256333333333329,
+      "passby_fcw_s": 1.0652499999999996,
+      "passby_aeb_s": 0.6166666666666665,
+      "mean_actors": 7.142857142857143
+    },
+    {
+      "density": "dense",
+      "mode": "off",
+      "episodes": 1400,
+      "collisions": 992,
+      "collision_rate": 0.7085714285714285,
+      "ci95": [
+        0.684222416143512,
+        0.7317789332964817
+      ],
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "passby_fcw_s": 0,
+      "passby_aeb_s": 0,
+      "mean_actors": 11.142857142857142
+    },
+    {
+      "density": "dense",
+      "mode": "base",
+      "episodes": 1400,
+      "collisions": 504,
+      "collision_rate": 0.36,
+      "ci95": [
+        0.33527067528530374,
+        0.3854955422138784
+      ],
+      "mean_fcw_s": 0.8391904761904756,
+      "mean_aeb_s": 1.05395238095238,
+      "passby_fcw_s": 0.015249999999999994,
+      "passby_aeb_s": 0.012000000000000005,
+      "mean_actors": 11.142857142857142
+    },
+    {
+      "density": "dense",
+      "mode": "vn",
+      "episodes": 1400,
+      "collisions": 47,
+      "collision_rate": 0.03357142857142857,
+      "ci95": [
+        0.025339235470915825,
+        0.044356376911563786
+      ],
+      "mean_fcw_s": 1.716666666666665,
+      "mean_aeb_s": 2.3090595238095193,
+      "passby_fcw_s": 1.1737499999999998,
+      "passby_aeb_s": 0.7732499999999998,
+      "mean_actors": 11.142857142857142
+    },
+    {
+      "density": "very_dense",
+      "mode": "off",
+      "episodes": 1400,
+      "collisions": 992,
+      "collision_rate": 0.7085714285714285,
+      "ci95": [
+        0.684222416143512,
+        0.7317789332964817
+      ],
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "passby_fcw_s": 0,
+      "passby_aeb_s": 0,
+      "mean_actors": 17.142857142857142
+    },
+    {
+      "density": "very_dense",
+      "mode": "base",
+      "episodes": 1400,
+      "collisions": 503,
+      "collision_rate": 0.35928571428571426,
+      "ci95": [
+        0.3345692414316854,
+        0.3847723139118802
+      ],
+      "mean_fcw_s": 0.8565833333333327,
+      "mean_aeb_s": 1.074916666666666,
+      "passby_fcw_s": 0.03758333333333333,
+      "passby_aeb_s": 0.030250000000000013,
+      "mean_actors": 17.142857142857142
+    },
+    {
+      "density": "very_dense",
+      "mode": "vn",
+      "episodes": 1400,
+      "collisions": 45,
+      "collision_rate": 0.03214285714285714,
+      "ci95": [
+        0.0241080737746041,
+        0.042738214296642665
+      ],
+      "mean_fcw_s": 1.7991428571428554,
+      "mean_aeb_s": 2.3782976190476144,
+      "passby_fcw_s": 1.3133333333333335,
+      "passby_aeb_s": 0.983916666666666,
+      "mean_actors": 17.142857142857142
+    }
+  ],
+  "cells": [
+    {
+      "density": "sparse",
+      "scenario": "lead_brake",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 50.040000000000134,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "lead_brake",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 2.484666666666665,
+      "mean_aeb_s": 3.0070833333333282,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "lead_brake",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 2.484666666666665,
+      "mean_aeb_s": 3.0070833333333282,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "cutin",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 24.870448770144012,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "cutin",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 157,
+      "collision_rate": 0.785,
+      "ci95": [
+        0.7229757022632792,
+        0.836282074363278
+      ],
+      "mean_impact_kmh": 21.972643388130578,
+      "mean_fcw_s": 0.4022500000000001,
+      "mean_aeb_s": 0.5879999999999999,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "cutin",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 1,
+      "collision_rate": 0.005,
+      "ci95": [
+        0.0008831459893662051,
+        0.02777439986977148
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 1.5486666666666662,
+      "mean_aeb_s": 2.1814999999999944,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "weave",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 178,
+      "collision_rate": 0.89,
+      "ci95": [
+        0.8390720169908703,
+        0.9262280983928396
+      ],
+      "mean_impact_kmh": 16.143521349117833,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 6
+    },
+    {
+      "density": "sparse",
+      "scenario": "weave",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 45,
+      "collision_rate": 0.225,
+      "ci95": [
+        0.1726228378691562,
+        0.28774246538592035
+      ],
+      "mean_impact_kmh": 12.302987093148959,
+      "mean_fcw_s": 1.1870833333333335,
+      "mean_aeb_s": 1.1816666666666666,
+      "mean_actors": 6
+    },
+    {
+      "density": "sparse",
+      "scenario": "weave",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 14,
+      "collision_rate": 0.07,
+      "ci95": [
+        0.04215178292291873,
+        0.11405578216683726
+      ],
+      "mean_impact_kmh": 1.307792950975051,
+      "mean_fcw_s": 1.261166666666667,
+      "mean_aeb_s": 1.4409999999999998,
+      "mean_actors": 6
+    },
+    {
+      "density": "sparse",
+      "scenario": "passby",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 5
+    },
+    {
+      "density": "sparse",
+      "scenario": "passby",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 5
+    },
+    {
+      "density": "sparse",
+      "scenario": "passby",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.9544166666666662,
+      "mean_aeb_s": 0.46783333333333327,
+      "mean_actors": 5
+    },
+    {
+      "density": "sparse",
+      "scenario": "blind",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "blind",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "blind",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.14300000000000002,
+      "mean_aeb_s": 0.7540000000000002,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "squeeze",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 14,
+      "collision_rate": 0.07,
+      "ci95": [
+        0.04215178292291873,
+        0.11405578216683726
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 3
+    },
+    {
+      "density": "sparse",
+      "scenario": "squeeze",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 2,
+      "collision_rate": 0.01,
+      "ci95": [
+        0.0027466006037749346,
+        0.03572248519617954
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.08091666666666665,
+      "mean_aeb_s": 0.30708333333333343,
+      "mean_actors": 3
+    },
+    {
+      "density": "sparse",
+      "scenario": "squeeze",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.7848333333333336,
+      "mean_aeb_s": 1.7809166666666667,
+      "mean_actors": 3
+    },
+    {
+      "density": "sparse",
+      "scenario": "oncoming_edge",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 75.23999999999982,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "oncoming_edge",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 103,
+      "collision_rate": 0.515,
+      "ci95": [
+        0.44610724474630287,
+        0.5833273750761475
+      ],
+      "mean_impact_kmh": 46.86174757281554,
+      "mean_fcw_s": 1.325583333333331,
+      "mean_aeb_s": 1.8105833333333337,
+      "mean_actors": 2
+    },
+    {
+      "density": "sparse",
+      "scenario": "oncoming_edge",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 3.8541666666666594,
+      "mean_aeb_s": 5.770833333333318,
+      "mean_actors": 2
+    },
+    {
+      "density": "medium",
+      "scenario": "lead_brake",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 50.040000000000134,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "lead_brake",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 2.484666666666665,
+      "mean_aeb_s": 3.0070833333333282,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "lead_brake",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 2.5427499999999976,
+      "mean_aeb_s": 3.0529999999999933,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "cutin",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 24.870448770144012,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "cutin",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 157,
+      "collision_rate": 0.785,
+      "ci95": [
+        0.7229757022632792,
+        0.836282074363278
+      ],
+      "mean_impact_kmh": 21.972643388130578,
+      "mean_fcw_s": 0.4022500000000001,
+      "mean_aeb_s": 0.5879999999999999,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "cutin",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 1,
+      "collision_rate": 0.005,
+      "ci95": [
+        0.0008831459893662051,
+        0.02777439986977148
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 1.556916666666666,
+      "mean_aeb_s": 2.1879999999999944,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "weave",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 178,
+      "collision_rate": 0.89,
+      "ci95": [
+        0.8390720169908703,
+        0.9262280983928396
+      ],
+      "mean_impact_kmh": 16.143521349117833,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 10
+    },
+    {
+      "density": "medium",
+      "scenario": "weave",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 45,
+      "collision_rate": 0.225,
+      "ci95": [
+        0.1726228378691562,
+        0.28774246538592035
+      ],
+      "mean_impact_kmh": 12.302987093148959,
+      "mean_fcw_s": 1.1870833333333335,
+      "mean_aeb_s": 1.1816666666666666,
+      "mean_actors": 10
+    },
+    {
+      "density": "medium",
+      "scenario": "weave",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 12,
+      "collision_rate": 0.06,
+      "ci95": [
+        0.03465184990127151,
+        0.10193263530685089
+      ],
+      "mean_impact_kmh": 0.4782324463874193,
+      "mean_fcw_s": 1.2520833333333334,
+      "mean_aeb_s": 1.4859999999999993,
+      "mean_actors": 10
+    },
+    {
+      "density": "medium",
+      "scenario": "passby",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 9
+    },
+    {
+      "density": "medium",
+      "scenario": "passby",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.015249999999999994,
+      "mean_aeb_s": 0.012000000000000005,
+      "mean_actors": 9
+    },
+    {
+      "density": "medium",
+      "scenario": "passby",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 1.0652499999999996,
+      "mean_aeb_s": 0.6166666666666665,
+      "mean_actors": 9
+    },
+    {
+      "density": "medium",
+      "scenario": "blind",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 2.8916673300228086,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "blind",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 198,
+      "collision_rate": 0.99,
+      "ci95": [
+        0.9642775148038205,
+        0.9972533993962251
+      ],
+      "mean_impact_kmh": 0.7104213124526794,
+      "mean_fcw_s": 0.2257500000000002,
+      "mean_aeb_s": 0.29900000000000027,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "blind",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 23,
+      "collision_rate": 0.115,
+      "ci95": [
+        0.07786317221824318,
+        0.16664825233886393
+      ],
+      "mean_impact_kmh": 0.07477864828608612,
+      "mean_fcw_s": 0.4367500000000004,
+      "mean_aeb_s": 0.8653333333333336,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "squeeze",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 14,
+      "collision_rate": 0.07,
+      "ci95": [
+        0.04215178292291873,
+        0.11405578216683726
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 7
+    },
+    {
+      "density": "medium",
+      "scenario": "squeeze",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 2,
+      "collision_rate": 0.01,
+      "ci95": [
+        0.0027466006037749346,
+        0.03572248519617954
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.0880833333333333,
+      "mean_aeb_s": 0.31291666666666673,
+      "mean_actors": 7
+    },
+    {
+      "density": "medium",
+      "scenario": "squeeze",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.8707500000000005,
+      "mean_aeb_s": 1.8166666666666662,
+      "mean_actors": 7
+    },
+    {
+      "density": "medium",
+      "scenario": "oncoming_edge",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 75.23999999999982,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "oncoming_edge",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 103,
+      "collision_rate": 0.515,
+      "ci95": [
+        0.44610724474630287,
+        0.5833273750761475
+      ],
+      "mean_impact_kmh": 46.86174757281554,
+      "mean_fcw_s": 1.325583333333331,
+      "mean_aeb_s": 1.8105833333333337,
+      "mean_actors": 6
+    },
+    {
+      "density": "medium",
+      "scenario": "oncoming_edge",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 3.859166666666659,
+      "mean_aeb_s": 5.76866666666665,
+      "mean_actors": 6
+    },
+    {
+      "density": "dense",
+      "scenario": "lead_brake",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 50.040000000000134,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "lead_brake",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 2.484666666666665,
+      "mean_aeb_s": 3.0070833333333282,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "lead_brake",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 2.6080833333333304,
+      "mean_aeb_s": 3.108416666666659,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "cutin",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 24.870448770144012,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "cutin",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 157,
+      "collision_rate": 0.785,
+      "ci95": [
+        0.7229757022632792,
+        0.836282074363278
+      ],
+      "mean_impact_kmh": 21.972643388130578,
+      "mean_fcw_s": 0.4022500000000001,
+      "mean_aeb_s": 0.5879999999999999,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "cutin",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 1,
+      "collision_rate": 0.005,
+      "ci95": [
+        0.0008831459893662051,
+        0.02777439986977148
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 1.5417499999999993,
+      "mean_aeb_s": 2.189583333333328,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "weave",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 178,
+      "collision_rate": 0.89,
+      "ci95": [
+        0.8390720169908703,
+        0.9262280983928396
+      ],
+      "mean_impact_kmh": 16.143521349117833,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 14
+    },
+    {
+      "density": "dense",
+      "scenario": "weave",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 45,
+      "collision_rate": 0.225,
+      "ci95": [
+        0.1726228378691562,
+        0.28774246538592035
+      ],
+      "mean_impact_kmh": 12.302987093148959,
+      "mean_fcw_s": 1.1870833333333335,
+      "mean_aeb_s": 1.1816666666666666,
+      "mean_actors": 14
+    },
+    {
+      "density": "dense",
+      "scenario": "weave",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 11,
+      "collision_rate": 0.055,
+      "ci95": [
+        0.0309850208013701,
+        0.0957879244659355
+      ],
+      "mean_impact_kmh": 0.5217081233317301,
+      "mean_fcw_s": 1.2678333333333334,
+      "mean_aeb_s": 1.507166666666666,
+      "mean_actors": 14
+    },
+    {
+      "density": "dense",
+      "scenario": "passby",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 13
+    },
+    {
+      "density": "dense",
+      "scenario": "passby",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.015249999999999994,
+      "mean_aeb_s": 0.012000000000000005,
+      "mean_actors": 13
+    },
+    {
+      "density": "dense",
+      "scenario": "passby",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 1.1737499999999998,
+      "mean_aeb_s": 0.7732499999999998,
+      "mean_actors": 13
+    },
+    {
+      "density": "dense",
+      "scenario": "blind",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 5.170525804053527,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "blind",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 197,
+      "collision_rate": 0.985,
+      "ci95": [
+        0.9568335194437212,
+        0.9948858548155077
+      ],
+      "mean_impact_kmh": 1.6080231194468544,
+      "mean_fcw_s": 0.3714166666666669,
+      "mean_aeb_s": 0.4654166666666672,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "blind",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 35,
+      "collision_rate": 0.175,
+      "ci95": [
+        0.12860441174608936,
+        0.23364549210081922
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.6350833333333334,
+      "mean_aeb_s": 0.9901666666666664,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "squeeze",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 14,
+      "collision_rate": 0.07,
+      "ci95": [
+        0.04215178292291873,
+        0.11405578216683726
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 11
+    },
+    {
+      "density": "dense",
+      "scenario": "squeeze",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 2,
+      "collision_rate": 0.01,
+      "ci95": [
+        0.0027466006037749346,
+        0.03572248519617954
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.0880833333333333,
+      "mean_aeb_s": 0.31291666666666673,
+      "mean_actors": 11
+    },
+    {
+      "density": "dense",
+      "scenario": "squeeze",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.9270833333333338,
+      "mean_aeb_s": 1.8314166666666665,
+      "mean_actors": 11
+    },
+    {
+      "density": "dense",
+      "scenario": "oncoming_edge",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 75.23999999999982,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "oncoming_edge",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 103,
+      "collision_rate": 0.515,
+      "ci95": [
+        0.44610724474630287,
+        0.5833273750761475
+      ],
+      "mean_impact_kmh": 46.86174757281554,
+      "mean_fcw_s": 1.325583333333331,
+      "mean_aeb_s": 1.8105833333333337,
+      "mean_actors": 10
+    },
+    {
+      "density": "dense",
+      "scenario": "oncoming_edge",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 3.863083333333325,
+      "mean_aeb_s": 5.763416666666651,
+      "mean_actors": 10
+    },
+    {
+      "density": "very_dense",
+      "scenario": "lead_brake",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 50.040000000000134,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "lead_brake",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 2.4876666666666645,
+      "mean_aeb_s": 3.0135833333333277,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "lead_brake",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 2.679583333333329,
+      "mean_aeb_s": 3.158583333333327,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "cutin",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 24.870448770144012,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "cutin",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 157,
+      "collision_rate": 0.785,
+      "ci95": [
+        0.7229757022632792,
+        0.836282074363278
+      ],
+      "mean_impact_kmh": 21.972643388130578,
+      "mean_fcw_s": 0.40266666666666673,
+      "mean_aeb_s": 0.5879999999999999,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "cutin",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 1,
+      "collision_rate": 0.005,
+      "ci95": [
+        0.0008831459893662051,
+        0.02777439986977148
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 1.5509999999999993,
+      "mean_aeb_s": 2.2352499999999944,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "weave",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 178,
+      "collision_rate": 0.89,
+      "ci95": [
+        0.8390720169908703,
+        0.9262280983928396
+      ],
+      "mean_impact_kmh": 16.143521349117833,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 20
+    },
+    {
+      "density": "very_dense",
+      "scenario": "weave",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 45,
+      "collision_rate": 0.225,
+      "ci95": [
+        0.1726228378691562,
+        0.28774246538592035
+      ],
+      "mean_impact_kmh": 12.302987093148959,
+      "mean_fcw_s": 1.1870833333333335,
+      "mean_aeb_s": 1.1816666666666666,
+      "mean_actors": 20
+    },
+    {
+      "density": "very_dense",
+      "scenario": "weave",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 9,
+      "collision_rate": 0.045,
+      "ci95": [
+        0.02385227172470417,
+        0.08329759366096785
+      ],
+      "mean_impact_kmh": 0.38848398648203286,
+      "mean_fcw_s": 1.2887499999999996,
+      "mean_aeb_s": 1.5319166666666661,
+      "mean_actors": 20
+    },
+    {
+      "density": "very_dense",
+      "scenario": "passby",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 19
+    },
+    {
+      "density": "very_dense",
+      "scenario": "passby",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.03758333333333333,
+      "mean_aeb_s": 0.030250000000000013,
+      "mean_actors": 19
+    },
+    {
+      "density": "very_dense",
+      "scenario": "passby",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 1.3133333333333335,
+      "mean_aeb_s": 0.983916666666666,
+      "mean_actors": 19
+    },
+    {
+      "density": "very_dense",
+      "scenario": "blind",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 7.686534827802984,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "blind",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 196,
+      "collision_rate": 0.98,
+      "ci95": [
+        0.9497121344948062,
+        0.9921956998236059
+      ],
+      "mean_impact_kmh": 2.6918647938778575,
+      "mean_fcw_s": 0.4488333333333335,
+      "mean_aeb_s": 0.5730000000000005,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "blind",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 35,
+      "collision_rate": 0.175,
+      "ci95": [
+        0.12860441174608936,
+        0.23364549210081922
+      ],
+      "mean_impact_kmh": 0.5051185712303432,
+      "mean_fcw_s": 0.8569166666666664,
+      "mean_aeb_s": 1.1065833333333328,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "squeeze",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 14,
+      "collision_rate": 0.07,
+      "ci95": [
+        0.04215178292291873,
+        0.11405578216683726
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 17
+    },
+    {
+      "density": "very_dense",
+      "scenario": "squeeze",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 2,
+      "collision_rate": 0.01,
+      "ci95": [
+        0.0027466006037749346,
+        0.03572248519617954
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 0.10666666666666666,
+      "mean_aeb_s": 0.3273333333333334,
+      "mean_actors": 17
+    },
+    {
+      "density": "very_dense",
+      "scenario": "squeeze",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 1.019916666666667,
+      "mean_aeb_s": 1.874749999999999,
+      "mean_actors": 17
+    },
+    {
+      "density": "very_dense",
+      "scenario": "oncoming_edge",
+      "mode": "off",
+      "episodes": 200,
+      "collisions": 200,
+      "collision_rate": 1,
+      "ci95": [
+        0.9811539940816792,
+        1
+      ],
+      "mean_impact_kmh": 75.23999999999982,
+      "mean_fcw_s": 0,
+      "mean_aeb_s": 0,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "oncoming_edge",
+      "mode": "base",
+      "episodes": 200,
+      "collisions": 103,
+      "collision_rate": 0.515,
+      "ci95": [
+        0.44610724474630287,
+        0.5833273750761475
+      ],
+      "mean_impact_kmh": 46.86174757281554,
+      "mean_fcw_s": 1.325583333333331,
+      "mean_aeb_s": 1.8105833333333337,
+      "mean_actors": 16
+    },
+    {
+      "density": "very_dense",
+      "scenario": "oncoming_edge",
+      "mode": "vn",
+      "episodes": 200,
+      "collisions": 0,
+      "collision_rate": 0,
+      "ci95": [
+        0,
+        0.018846005918320894
+      ],
+      "mean_impact_kmh": 0,
+      "mean_fcw_s": 3.884499999999992,
+      "mean_aeb_s": 5.757083333333316,
+      "mean_actors": 16
+    }
+  ],
+  "interpretation": "Ghép cặp theo seed; mô tả, không phải kiểm định. Mức mật độ là giả định (số xe nền thêm vào), chưa hiệu chỉnh theo số đo thực; xe nền không tương tác với nhau; \"sparse\" trùng dataset v1. FCW/AEB ở passby là chỉ báo can thiệp không mong muốn, không phải false-positive rate theo sự kiện."
+}
